@@ -1,0 +1,1342 @@
+{
+  "line_name": "Pune Metro Network (Sample Prototype Data)",
+  "is_sample_data": true,
+  "disclaimer": "SAMPLE DATA FOR HACKATHON PROTOTYPE ONLY - NOT OFFICIAL PUNE METRO DATA. Confirm platform signs and timings at the station.",
+  "directions": [
+    "towards Maan",
+    "towards Civil Court",
+    "towards Swargate",
+    "towards PCMC",
+    "towards Ramwadi",
+    "towards Vanaz"
+  ],
+  "lines": {
+    "pink": {
+      "name": "Pink Line (Line 3: Civil Court - Maan)",
+      "terminals": [
+        "Civil Court",
+        "Maan (Megapolis Circle)"
+      ],
+      "avg_minutes_per_stop": 2.5,
+      "stations": [
+        "Civil Court",
+        "Savitribai Phule Pune University",
+        "Aundh",
+        "Balewadi High Street",
+        "Balewadi Stadium",
+        "Wakad Chowk",
+        "Maan (Megapolis Circle)"
+      ]
+    },
+    "purple": {
+      "name": "Purple Line (PCMC - Swargate)",
+      "terminals": [
+        "PCMC (Chinchwad)",
+        "Swargate"
+      ],
+      "avg_minutes_per_stop": 2.5,
+      "stations": [
+        "PCMC (Chinchwad)",
+        "Sant Tukaram Nagar",
+        "Bhosari (Nashik Phata)",
+        "Kasarwadi",
+        "Phugewadi",
+        "Dapodi",
+        "Bopodi",
+        "Khadki",
+        "Range Hill",
+        "Shivaji Nagar",
+        "Civil Court",
+        "Budhwar Peth",
+        "Mandai",
+        "Swargate"
+      ]
+    },
+    "aqua": {
+      "name": "Aqua Line (Vanaz - Ramwadi)",
+      "terminals": [
+        "Vanaz",
+        "Ramwadi"
+      ],
+      "avg_minutes_per_stop": 2.5,
+      "stations": [
+        "Vanaz",
+        "Anand Nagar",
+        "Ideal Colony",
+        "Nal Stop",
+        "Garware College",
+        "Deccan Gymkhana",
+        "Chhatrapati Sambhaji Udyan",
+        "PMC",
+        "Civil Court",
+        "Mangalwar Peth",
+        "Pune Railway Station",
+        "Ruby Hall Clinic",
+        "Bund Garden",
+        "Yerawada",
+        "Kalyani Nagar",
+        "Ramwadi"
+      ]
+    }
+  },
+  "non_metro_destinations": [
+    {
+      "name": "Katraj",
+      "aliases": [
+        "Katraj Chowk",
+        "Katraj Dairy",
+        "Bharati Vidyapeeth Katraj"
+      ],
+      "nearest_station": "Swargate",
+      "recommended_exit": "Exit 1 - Satara Road / Swargate Bus Stand Side (Sample)",
+      "last_mile_options": [
+        "PMPML bus toward Katraj from Swargate Bus Stand",
+        "Auto-rickshaw from Satara Road exit",
+        "App-based cab from Swargate pickup bay"
+      ],
+      "notes": "Katraj does not have a metro station yet. Take the Purple Line to Swargate and continue south on Satara Road."
+    },
+    {
+      "name": "Nigdi",
+      "aliases": [
+        "Nigdi Pradhikaran",
+        "Bhakti Shakti"
+      ],
+      "nearest_station": "PCMC (Chinchwad)",
+      "recommended_exit": "Exit 1 - Old Mumbai-Pune Highway North Side (Sample)",
+      "last_mile_options": [
+        "PMPML bus toward Nigdi / Bhakti Shakti",
+        "Auto-rickshaw",
+        "Cab"
+      ],
+      "notes": "Take the Purple Line to PCMC (Chinchwad) and use road transport north toward Nigdi."
+    },
+    {
+      "name": "Hadapsar",
+      "aliases": [
+        "Hadapsar Gadital",
+        "Magarpatta"
+      ],
+      "nearest_station": "Pune Railway Station",
+      "recommended_exit": "Exit 1 - Station Road / Bus Stand Side (Sample)",
+      "last_mile_options": [
+        "PMPML bus toward Hadapsar",
+        "Auto-rickshaw",
+        "Cab"
+      ],
+      "notes": "Hadapsar has no metro station. Exit at Pune Railway Station (or Ramwadi) for buses and autos."
+    },
+    {
+      "name": "Pune Airport",
+      "aliases": [
+        "Lohegaon Airport",
+        "Airport",
+        "Viman Nagar"
+      ],
+      "nearest_station": "Ramwadi",
+      "recommended_exit": "Exit 2 - Airport Road / Viman Nagar Side (Sample)",
+      "last_mile_options": [
+        "Airport feeder bus / PMPML bus",
+        "Auto-rickshaw",
+        "Cab"
+      ],
+      "notes": "Take the Aqua Line to Ramwadi and take a short auto, cab, or feeder bus to Pune Airport."
+    },
+    {
+      "name": "Kharadi",
+      "aliases": [
+        "EON IT Park",
+        "Kharadi Bypass"
+      ],
+      "nearest_station": "Ramwadi",
+      "recommended_exit": "Exit 1 - Nagar Road East Side (Sample)",
+      "last_mile_options": [
+        "PMPML bus along Nagar Road toward Kharadi",
+        "Auto-rickshaw",
+        "Cab"
+      ],
+      "notes": "Take the Aqua Line to Ramwadi and continue east along Nagar Road."
+    },
+    {
+      "name": "Hinjewadi Phase 1",
+      "aliases": [
+        "Hinjewadi",
+        "Infosys Phase 1",
+        "Wipro Circle"
+      ],
+      "nearest_station": "Wakad Chowk",
+      "recommended_exit": "Exit 1 - Wakad Bridge / Hinjewadi Road Side (Sample)",
+      "last_mile_options": [
+        "PMPML / Metro feeder bus toward Hinjewadi Phase 1",
+        "Auto-rickshaw",
+        "Cab"
+      ],
+      "notes": "Take the Pink Line to Wakad Chowk or Maan (Megapolis Circle) depending on your Hinjewadi phase."
+    }
+  ],
+  "stations": [
+    {
+      "name": "Civil Court",
+      "order": 1,
+      "lines": [
+        "pink",
+        "purple",
+        "aqua"
+      ],
+      "aliases": [
+        "Civil Court Interchange",
+        "Nyayalaya",
+        "District Court"
+      ],
+      "is_interchange": true,
+      "interchange_notes": "Major 3-line interchange connecting Purple Line (PCMC-Swargate), Aqua Line (Vanaz-Ramwadi), and Pink Line (Civil Court-Maan). Follow colour-coded concourse signs to switch lines without leaving the paid area.",
+      "entry_and_boarding": "Enter via Exit 1/2, scan QR/card at fare gates, pass security check, and follow Pink, Purple, or Aqua overhead signs to your platform.",
+      "platforms": {
+        "towards Maan": "Pink Line Platform 1 (Sample) — check display for Maan (Megapolis Circle)",
+        "towards Swargate": "Purple Line Underground Platform 1 (Sample) — check display for Swargate",
+        "towards PCMC (Chinchwad)": "Purple Line Underground Platform 2 (Sample) — check display for PCMC",
+        "towards Ramwadi": "Aqua Line Platform 1 (Sample) — check display for Ramwadi",
+        "towards Vanaz": "Aqua Line Platform 2 (Sample) — check display for Vanaz"
+      },
+      "lift_info": "Sample: Lift A near Concourse East connects street level to concourse and all interchange platforms.",
+      "exits": [
+        "Exit 1 - District Court Gate (Sample)",
+        "Exit 2 - Shivajinagar Bus Stand Side (Sample)",
+        "Exit 3 - Interchange Walkway (Sample)"
+      ],
+      "help_point_info": "Sample: Staffed Help Desk at Concourse Center; Emergency Help Point pillar near Platform 1 lift.",
+      "nearby_landmarks": [
+        "Pune District Court",
+        "Mutha River Bridge",
+        "Interchange Hub"
+      ],
+      "accessibility_notes": "Sample: Tactile paving from Exit 1 to platforms; wheelchair-accessible wide fare gate on the left.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Savitribai Phule Pune University",
+      "order": 2,
+      "lines": [
+        "pink"
+      ],
+      "aliases": [
+        "SPPU",
+        "Pune University",
+        "University",
+        "University Chowk"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter from University Main Gate footpath, clear fare gates and security on concourse, then take lift or stairs to Platform 1 (towards Maan) or Platform 2 (towards Civil Court).",
+      "platforms": {
+        "towards Maan": "Platform 1 (Sample) — board train displaying Maan (Megapolis Circle)",
+        "towards Civil Court": "Platform 2 (Sample) — board train displaying Civil Court"
+      },
+      "lift_info": "Sample: Two passenger lifts at Concourse West connecting Main Gate footpath to both platforms.",
+      "exits": [
+        "Exit 1 - University Main Gate (Sample)",
+        "Exit 2 - Ganeshkhind Road North (Sample)"
+      ],
+      "help_point_info": "Sample: Yellow Help Point button beside ticket counter and at middle of each platform.",
+      "nearby_landmarks": [
+        "Savitribai Phule Pune University Main Gate",
+        "University Chowk",
+        "E-Square Junction"
+      ],
+      "accessibility_notes": "Sample: Ramps at Exit 1; audio announcement beacon at concourse lift lobby.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Aundh",
+      "order": 3,
+      "lines": [
+        "pink"
+      ],
+      "aliases": [
+        "Parihar Chowk",
+        "Aundh Station"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter via Exit 1 or Exit 2, complete ticket scan and security at concourse, then board Platform 1 (towards Maan) or Platform 2 (towards Civil Court).",
+      "platforms": {
+        "towards Maan": "Platform 1 (Sample) — board train displaying Maan (Megapolis Circle)",
+        "towards Civil Court": "Platform 2 (Sample) — board train displaying Civil Court"
+      },
+      "lift_info": "Sample: Street-to-concourse lift outside Exit 2 and platform lifts near coach 2.",
+      "exits": [
+        "Exit 1 - Parihar Chowk Side (Sample)",
+        "Exit 2 - ITI Road Side (Sample)"
+      ],
+      "help_point_info": "Sample: Customer Care kiosk near Gate B; intercom help point on both platforms.",
+      "nearby_landmarks": [
+        "Parihar Chowk",
+        "Aundh Chest Hospital",
+        "ITI Road Market"
+      ],
+      "accessibility_notes": "Sample: Step-free ramp at Exit 2; tactile guidance path to elevator and priority seating zone.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Balewadi High Street",
+      "order": 4,
+      "lines": [
+        "pink"
+      ],
+      "aliases": [
+        "Balewadi High St",
+        "High Street"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter via Plaza or Baner Link side, scan ticket at concourse, and go to Platform 1 (towards Maan) or Platform 2 (towards Civil Court).",
+      "platforms": {
+        "towards Maan": "Platform 1 (Sample) — board train displaying Maan (Megapolis Circle)",
+        "towards Civil Court": "Platform 2 (Sample) — board train displaying Civil Court"
+      },
+      "lift_info": "Sample: Central concourse lift serving street level and both platforms near coach 1.",
+      "exits": [
+        "Exit 1 - Balewadi High Street Plaza (Sample)",
+        "Exit 2 - Baner Link Road Side (Sample)"
+      ],
+      "help_point_info": "Sample: Station Control Room window at concourse center; platform emergency call box near stairs.",
+      "nearby_landmarks": [
+        "Balewadi High Street",
+        "Cummins Campus",
+        "Baner-Balewadi Connector"
+      ],
+      "accessibility_notes": "Sample: Accessible restroom on concourse near Exit 1; tactile strips along platform edge.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Balewadi Stadium",
+      "order": 5,
+      "lines": [
+        "pink"
+      ],
+      "aliases": [
+        "Sports Complex",
+        "Shree Shiv Chhatrapati Sports Complex"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter from Sports Complex Main Gate or Mahalunge side, pass fare gates, and take North/South lift or escalator to Platform 1 (towards Maan) or Platform 2 (towards Civil Court).",
+      "platforms": {
+        "towards Maan": "Platform 1 (Sample) — board train displaying Maan (Megapolis Circle)",
+        "towards Civil Court": "Platform 2 (Sample) — board train displaying Civil Court"
+      },
+      "lift_info": "Sample: High-capacity lifts at North and South ends connecting concourse to platforms.",
+      "exits": [
+        "Exit 1 - Sports Complex Main Gate (Sample)",
+        "Exit 2 - Mahalunge Road Side (Sample)"
+      ],
+      "help_point_info": "Sample: Help desk opposite fare gates; emergency help pillars near both platform lifts.",
+      "nearby_landmarks": [
+        "Shree Shiv Chhatrapati Sports Complex",
+        "Balewadi Phata",
+        "Mahalunge Junction"
+      ],
+      "accessibility_notes": "Sample: Wide wheelchair gates at both ends; gentle ramp access from Exit 1 drop-off bay.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Wakad Chowk",
+      "order": 6,
+      "lines": [
+        "pink"
+      ],
+      "aliases": [
+        "Wakad",
+        "Wakad Bridge"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter via Exit 1 or Exit 2, scan QR/card at concourse, and board Platform 1 (towards Maan) or Platform 2 (towards Civil Court).",
+      "platforms": {
+        "towards Maan": "Platform 1 (Sample) — board train displaying Maan (Megapolis Circle)",
+        "towards Civil Court": "Platform 2 (Sample) — board train displaying Civil Court"
+      },
+      "lift_info": "Sample: Lift at East entrance (Hinjewadi road side) and platform lift near middle coach.",
+      "exits": [
+        "Exit 1 - Wakad Bridge Side (Sample)",
+        "Exit 2 - Bhumkar Chowk Direction (Sample)"
+      ],
+      "help_point_info": "Sample: Staffed help counter beside security check; platform SOS intercom near lift doors.",
+      "nearby_landmarks": [
+        "Wakad Chowk",
+        "Mumbai-Bengaluru Highway Flyover",
+        "Phoenix Mall of the Millennium Approach"
+      ],
+      "accessibility_notes": "Sample: Tactile tiles from Exit 1 to ticket counter; low-height ticket window available.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Maan (Megapolis Circle)",
+      "order": 7,
+      "lines": [
+        "pink"
+      ],
+      "aliases": [
+        "Maan",
+        "Megapolis Circle",
+        "Megapolis",
+        "Hinjewadi Phase 3"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Terminal station for Pink Line. Enter main concourse, scan ticket, and board trains departing towards Civil Court.",
+      "platforms": {
+        "towards Civil Court": "Platform 1/2 Terminal Departure (Sample) — board train displaying Civil Court"
+      },
+      "lift_info": "Sample: Terminal concourse lifts at both entrances with direct step-free access to platforms.",
+      "exits": [
+        "Exit 1 - Megapolis Circle / Phase 3 Side (Sample)",
+        "Exit 2 - Maan Village Road Side (Sample)"
+      ],
+      "help_point_info": "Sample: Terminal Control Desk at main concourse; help points at head and tail of platforms.",
+      "nearby_landmarks": [
+        "Megapolis Circle",
+        "Hinjewadi Phase 3 IT Park",
+        "Maan Gaon Approach"
+      ],
+      "accessibility_notes": "Sample: Step-free terminal transfer; accessible toilet and resting benches on concourse.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "PCMC (Chinchwad)",
+      "order": 101,
+      "lines": [
+        "purple"
+      ],
+      "aliases": [
+        "PCMC",
+        "Chinchwad",
+        "Pimpri Chinchwad",
+        "Chinchwad Station"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter from Old Mumbai-Pune Highway entrance, scan ticket at concourse fare gates, and go to Platform 1 (towards Swargate).",
+      "platforms": {
+        "towards Swargate": "Platform 1 (Sample) — board Purple Line train displaying Swargate"
+      },
+      "lift_info": "Sample: Street-to-concourse and concourse-to-platform lifts near Exit 1.",
+      "exits": [
+        "Exit 1 - Old Mumbai-Pune Highway North Side (Sample)",
+        "Exit 2 - PCMC Bhavan Side (Sample)"
+      ],
+      "help_point_info": "Sample: Customer Care desk at concourse center; platform emergency intercom.",
+      "nearby_landmarks": [
+        "PCMC Bhavan",
+        "Chinchwad Auto Cluster",
+        "Old Mumbai-Pune Highway"
+      ],
+      "accessibility_notes": "Sample: Step-free ramps, tactile paving, and wide wheelchair gate.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Sant Tukaram Nagar",
+      "order": 102,
+      "lines": [
+        "purple"
+      ],
+      "aliases": [
+        "Tukaram Nagar",
+        "Vallabhnagar"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter concourse from Vallabhnagar bus stand side, clear security, and choose Platform 1 (towards Swargate) or Platform 2 (towards PCMC).",
+      "platforms": {
+        "towards Swargate": "Platform 1 (Sample)",
+        "towards PCMC (Chinchwad)": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Concourse and platform lifts available at main entrance.",
+      "exits": [
+        "Exit 1 - Vallabhnagar ST Stand Side (Sample)",
+        "Exit 2 - YCM Hospital Side (Sample)"
+      ],
+      "help_point_info": "Sample: Help desk near fare gates.",
+      "nearby_landmarks": [
+        "Vallabhnagar Bus Stand",
+        "YCM Hospital"
+      ],
+      "accessibility_notes": "Sample: Wheelchair lift and tactile guidance path.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Bhosari (Nashik Phata)",
+      "order": 103,
+      "lines": [
+        "purple"
+      ],
+      "aliases": [
+        "Bhosari",
+        "Nashik Phata"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter from Nashik Phata junction, scan ticket at concourse, and board Platform 1 (towards Swargate) or Platform 2 (towards PCMC).",
+      "platforms": {
+        "towards Swargate": "Platform 1 (Sample)",
+        "towards PCMC (Chinchwad)": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Lift connecting street level, concourse, and platforms.",
+      "exits": [
+        "Exit 1 - Nashik Phata Flyover Side (Sample)",
+        "Exit 2 - Bhosari MIDC Road Side (Sample)"
+      ],
+      "help_point_info": "Sample: Concourse help counter.",
+      "nearby_landmarks": [
+        "Nashik Phata Flyover"
+      ],
+      "accessibility_notes": "Sample: Tactile tiles and wide fare gate.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Kasarwadi",
+      "order": 104,
+      "lines": [
+        "purple"
+      ],
+      "aliases": [],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter concourse, pass security, and board Platform 1 (towards Swargate) or Platform 2 (towards PCMC).",
+      "platforms": {
+        "towards Swargate": "Platform 1 (Sample)",
+        "towards PCMC (Chinchwad)": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Passenger lift at concourse center.",
+      "exits": [
+        "Exit 1 - Kasarwadi Railway Crossing Side (Sample)",
+        "Exit 2 - Highway East Side (Sample)"
+      ],
+      "help_point_info": "Sample: Help point near ticket counter.",
+      "nearby_landmarks": [
+        "Kasarwadi Railway Station"
+      ],
+      "accessibility_notes": "Sample: Step-free lift access.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Phugewadi",
+      "order": 105,
+      "lines": [
+        "purple"
+      ],
+      "aliases": [],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter concourse, clear fare gates, and take Platform 1 (towards Swargate) or Platform 2 (towards PCMC).",
+      "platforms": {
+        "towards Swargate": "Platform 1 (Sample)",
+        "towards PCMC (Chinchwad)": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Lift at main concourse.",
+      "exits": [
+        "Exit 1 - Phugewadi Main Road (Sample)",
+        "Exit 2 - Sandvik Colony Side (Sample)"
+      ],
+      "help_point_info": "Sample: Help desk beside security check.",
+      "nearby_landmarks": [
+        "Phugewadi Chowk"
+      ],
+      "accessibility_notes": "Sample: Tactile guidance path.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Dapodi",
+      "order": 106,
+      "lines": [
+        "purple"
+      ],
+      "aliases": [],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter from Dapodi bridge side, clear fare gates, and board Platform 1 (towards Swargate) or Platform 2 (towards PCMC).",
+      "platforms": {
+        "towards Swargate": "Platform 1 (Sample)",
+        "towards PCMC (Chinchwad)": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Lift from street to concourse and platforms.",
+      "exits": [
+        "Exit 1 - Dapodi Railway Station Side (Sample)",
+        "Exit 2 - Harris Bridge Side (Sample)"
+      ],
+      "help_point_info": "Sample: Station help window at concourse.",
+      "nearby_landmarks": [
+        "Dapodi Railway Station",
+        "Harris Bridge"
+      ],
+      "accessibility_notes": "Sample: Wheelchair accessible gates and lifts.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Bopodi",
+      "order": 107,
+      "lines": [
+        "purple"
+      ],
+      "aliases": [],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter concourse, scan QR/card, and go to Platform 1 (towards Swargate) or Platform 2 (towards PCMC).",
+      "platforms": {
+        "towards Swargate": "Platform 1 (Sample)",
+        "towards PCMC (Chinchwad)": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Lift available at concourse.",
+      "exits": [
+        "Exit 1 - Bopodi Market Side (Sample)",
+        "Exit 2 - Khadki Approach (Sample)"
+      ],
+      "help_point_info": "Sample: Concourse help counter.",
+      "nearby_landmarks": [
+        "Bopodi Market"
+      ],
+      "accessibility_notes": "Sample: Tactile paving and ramp.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Khadki",
+      "order": 108,
+      "lines": [
+        "purple"
+      ],
+      "aliases": [
+        "Kirkee"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter concourse, pass security, and board Platform 1 (towards Swargate) or Platform 2 (towards PCMC).",
+      "platforms": {
+        "towards Swargate": "Platform 1 (Sample)",
+        "towards PCMC (Chinchwad)": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Lift to both platforms.",
+      "exits": [
+        "Exit 1 - Khadki Railway Station Side (Sample)",
+        "Exit 2 - Cantonment Side (Sample)"
+      ],
+      "help_point_info": "Sample: Help point near fare gates.",
+      "nearby_landmarks": [
+        "Khadki Railway Station"
+      ],
+      "accessibility_notes": "Sample: Step-free lift access.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Range Hill",
+      "order": 109,
+      "lines": [
+        "purple"
+      ],
+      "aliases": [],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter concourse, clear fare gates, and take Platform 1 (towards Swargate) or Platform 2 (towards PCMC).",
+      "platforms": {
+        "towards Swargate": "Platform 1 (Sample)",
+        "towards PCMC (Chinchwad)": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Concourse-to-platform lift.",
+      "exits": [
+        "Exit 1 - Range Hill Road Side (Sample)",
+        "Exit 2 - Ganeshkhind Side (Sample)"
+      ],
+      "help_point_info": "Sample: Help desk near ticket counter.",
+      "nearby_landmarks": [
+        "Range Hill Depot"
+      ],
+      "accessibility_notes": "Sample: Wide wheelchair fare gate.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Shivaji Nagar",
+      "order": 110,
+      "lines": [
+        "purple"
+      ],
+      "aliases": [
+        "Shivajinagar",
+        "Shivajinagar Railway Station"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Underground Purple Line station. Enter via Shivajinagar subway entrance, scan ticket, and take escalator/lift down to Platform 1 (towards Swargate) or Platform 2 (towards PCMC).",
+      "platforms": {
+        "towards Swargate": "Platform 1 (Sample)",
+        "towards PCMC (Chinchwad)": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Street-to-concourse and underground platform lifts.",
+      "exits": [
+        "Exit 1 - Shivajinagar Railway Station Side (Sample)",
+        "Exit 2 - PMPML Bus Stand Side (Sample)"
+      ],
+      "help_point_info": "Sample: Staffed help booth at underground concourse.",
+      "nearby_landmarks": [
+        "Shivajinagar Railway Station",
+        "COEP"
+      ],
+      "accessibility_notes": "Sample: Underground lift access and tactile strips.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Budhwar Peth",
+      "order": 111,
+      "lines": [
+        "purple"
+      ],
+      "aliases": [
+        "Kasba Peth",
+        "Dagadusheth"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Underground station. Enter concourse, clear gates, and take lift/escalator to Platform 1 (towards Swargate) or Platform 2 (towards PCMC).",
+      "platforms": {
+        "towards Swargate": "Platform 1 (Sample)",
+        "towards PCMC (Chinchwad)": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Underground passenger lift to platforms.",
+      "exits": [
+        "Exit 1 - Budhwar Peth / Kasba Side (Sample)",
+        "Exit 2 - Laxmi Road Approach (Sample)"
+      ],
+      "help_point_info": "Sample: Concourse help desk.",
+      "nearby_landmarks": [
+        "Shaniwar Wada",
+        "Dagadusheth Halwai Temple"
+      ],
+      "accessibility_notes": "Sample: Step-free lift access.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Mandai",
+      "order": 112,
+      "lines": [
+        "purple"
+      ],
+      "aliases": [
+        "Mahatma Phule Mandai"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Underground station near Mandai market. Enter concourse, scan ticket, and go to Platform 1 (towards Swargate) or Platform 2 (towards PCMC).",
+      "platforms": {
+        "towards Swargate": "Platform 1 (Sample)",
+        "towards PCMC (Chinchwad)": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Street-to-platform lifts.",
+      "exits": [
+        "Exit 1 - Mandai Market Side (Sample)",
+        "Exit 2 - Shukrawar Peth Side (Sample)"
+      ],
+      "help_point_info": "Sample: Help desk near fare gates.",
+      "nearby_landmarks": [
+        "Mahatma Phule Mandai",
+        "Tulshibaug"
+      ],
+      "accessibility_notes": "Sample: Tactile guidance path and accessible gates.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Swargate",
+      "order": 113,
+      "lines": [
+        "purple"
+      ],
+      "aliases": [
+        "Swargate Bus Stand",
+        "Swargate Multimodal Hub"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Southern terminal of Purple Line. Enter underground concourse near Swargate Bus Stand, clear gates, and board trains towards PCMC (Chinchwad).",
+      "platforms": {
+        "towards PCMC (Chinchwad)": "Platform 1/2 Terminal Departure (Sample) — board train displaying PCMC"
+      },
+      "lift_info": "Sample: Lifts connecting underground concourse to Swargate Bus Stand and Satara Road exits.",
+      "exits": [
+        "Exit 1 - Satara Road / Swargate Bus Stand Side (Sample)",
+        "Exit 2 - Jedhe Chowk / Tilak Road Side (Sample)"
+      ],
+      "help_point_info": "Sample: Terminal Customer Care desk at concourse.",
+      "nearby_landmarks": [
+        "Swargate ST & PMPML Bus Hub",
+        "Jedhe Chowk",
+        "Satara Road"
+      ],
+      "accessibility_notes": "Sample: Step-free transfer to bus hub, wide gates, accessible toilets.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Vanaz",
+      "order": 201,
+      "lines": [
+        "aqua"
+      ],
+      "aliases": [
+        "Vanaz Corner",
+        "Kothrud Vanaz"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Western terminal of Aqua Line. Enter from Paud Road, clear fare gates, and board Platform 1 (towards Ramwadi).",
+      "platforms": {
+        "towards Ramwadi": "Platform 1 (Sample) — board Aqua Line train displaying Ramwadi"
+      },
+      "lift_info": "Sample: Street-to-concourse and platform lifts at main entrance.",
+      "exits": [
+        "Exit 1 - Paud Road / Kothrud Depot Side (Sample)",
+        "Exit 2 - Chandni Chowk Approach (Sample)"
+      ],
+      "help_point_info": "Sample: Terminal help desk near ticket counter.",
+      "nearby_landmarks": [
+        "Vanaz Corner",
+        "Kothrud"
+      ],
+      "accessibility_notes": "Sample: Step-free lift access and tactile paving.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Anand Nagar",
+      "order": 202,
+      "lines": [
+        "aqua"
+      ],
+      "aliases": [],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter concourse from Paud Road, clear fare gates, and board Platform 1 (towards Ramwadi) or Platform 2 (towards Vanaz).",
+      "platforms": {
+        "towards Ramwadi": "Platform 1 (Sample)",
+        "towards Vanaz": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Lift at main concourse.",
+      "exits": [
+        "Exit 1 - Paud Road North (Sample)",
+        "Exit 2 - Anand Nagar Colony (Sample)"
+      ],
+      "help_point_info": "Sample: Help point near fare gates.",
+      "nearby_landmarks": [
+        "Anand Nagar"
+      ],
+      "accessibility_notes": "Sample: Wide wheelchair gate.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Ideal Colony",
+      "order": 203,
+      "lines": [
+        "aqua"
+      ],
+      "aliases": [],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter concourse, scan ticket, and take Platform 1 (towards Ramwadi) or Platform 2 (towards Vanaz).",
+      "platforms": {
+        "towards Ramwadi": "Platform 1 (Sample)",
+        "towards Vanaz": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Passenger lift to platforms.",
+      "exits": [
+        "Exit 1 - Ideal Colony Side (Sample)",
+        "Exit 2 - MIT Road Approach (Sample)"
+      ],
+      "help_point_info": "Sample: Concourse help counter.",
+      "nearby_landmarks": [
+        "MIT Campus Approach"
+      ],
+      "accessibility_notes": "Sample: Tactile paving.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Nal Stop",
+      "order": 204,
+      "lines": [
+        "aqua"
+      ],
+      "aliases": [
+        "Nal Stop Chowk"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter from Karve Road, scan QR/card at concourse, and board Platform 1 (towards Ramwadi) or Platform 2 (towards Vanaz).",
+      "platforms": {
+        "towards Ramwadi": "Platform 1 (Sample)",
+        "towards Vanaz": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Lift serving street, concourse, and platforms.",
+      "exits": [
+        "Exit 1 - Karve Road / Law College Road Side (Sample)",
+        "Exit 2 - Erandwane Side (Sample)"
+      ],
+      "help_point_info": "Sample: Help desk near ticket counter.",
+      "nearby_landmarks": [
+        "Nal Stop Chowk",
+        "Film Institute Road"
+      ],
+      "accessibility_notes": "Sample: Step-free lift access.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Garware College",
+      "order": 205,
+      "lines": [
+        "aqua"
+      ],
+      "aliases": [
+        "Garware"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter concourse from Karve Road, pass security, and board Platform 1 (towards Ramwadi) or Platform 2 (towards Vanaz).",
+      "platforms": {
+        "towards Ramwadi": "Platform 1 (Sample)",
+        "towards Vanaz": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Lift at college gate side.",
+      "exits": [
+        "Exit 1 - Garware College Gate (Sample)",
+        "Exit 2 - Karve Road South (Sample)"
+      ],
+      "help_point_info": "Sample: Help point at concourse.",
+      "nearby_landmarks": [
+        "Garware College"
+      ],
+      "accessibility_notes": "Sample: Accessible ramp and lift.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Deccan Gymkhana",
+      "order": 206,
+      "lines": [
+        "aqua"
+      ],
+      "aliases": [
+        "Deccan",
+        "FC Road"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter from JM/FC Road side, scan ticket, and go to Platform 1 (towards Ramwadi) or Platform 2 (towards Vanaz).",
+      "platforms": {
+        "towards Ramwadi": "Platform 1 (Sample)",
+        "towards Vanaz": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Lift near concourse entrance.",
+      "exits": [
+        "Exit 1 - Fergusson College Road Side (Sample)",
+        "Exit 2 - Bhandarkar Road Side (Sample)"
+      ],
+      "help_point_info": "Sample: Customer Care desk at concourse.",
+      "nearby_landmarks": [
+        "Deccan Gymkhana",
+        "FC Road"
+      ],
+      "accessibility_notes": "Sample: Tactile paving and wide fare gate.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Chhatrapati Sambhaji Udyan",
+      "order": 207,
+      "lines": [
+        "aqua"
+      ],
+      "aliases": [
+        "Sambhaji Park",
+        "Sambhaji Udyan"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter from JM Road side, clear fare gates, and take Platform 1 (towards Ramwadi) or Platform 2 (towards Vanaz).",
+      "platforms": {
+        "towards Ramwadi": "Platform 1 (Sample)",
+        "towards Vanaz": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Lift connecting JM Road to concourse and platforms.",
+      "exits": [
+        "Exit 1 - Sambhaji Park / JM Road Side (Sample)",
+        "Exit 2 - Balgandharva Side (Sample)"
+      ],
+      "help_point_info": "Sample: Help window at concourse.",
+      "nearby_landmarks": [
+        "Sambhaji Park",
+        "Balgandharva Rangmandir"
+      ],
+      "accessibility_notes": "Sample: Step-free lift access.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "PMC",
+      "order": 208,
+      "lines": [
+        "aqua"
+      ],
+      "aliases": [
+        "Pune Municipal Corporation",
+        "PMC Bhavan"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter near PMC Bhavan, scan ticket, and board Platform 1 (towards Ramwadi) or Platform 2 (towards Vanaz).",
+      "platforms": {
+        "towards Ramwadi": "Platform 1 (Sample)",
+        "towards Vanaz": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Lift near PMC main entrance.",
+      "exits": [
+        "Exit 1 - PMC Bhavan Side (Sample)",
+        "Exit 2 - Congress Bhavan Side (Sample)"
+      ],
+      "help_point_info": "Sample: Help desk near fare gates.",
+      "nearby_landmarks": [
+        "PMC Bhavan",
+        "Modern Cafe Chowk"
+      ],
+      "accessibility_notes": "Sample: Wheelchair gate and tactile tiles.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Mangalwar Peth",
+      "order": 209,
+      "lines": [
+        "aqua"
+      ],
+      "aliases": [
+        "RTO"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter concourse, pass security, and take Platform 1 (towards Ramwadi) or Platform 2 (towards Vanaz).",
+      "platforms": {
+        "towards Ramwadi": "Platform 1 (Sample)",
+        "towards Vanaz": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Concourse lift to platforms.",
+      "exits": [
+        "Exit 1 - RTO Side (Sample)",
+        "Exit 2 - Mangalwar Peth Side (Sample)"
+      ],
+      "help_point_info": "Sample: Help point at concourse.",
+      "nearby_landmarks": [
+        "Pune RTO"
+      ],
+      "accessibility_notes": "Sample: Step-free lift access.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Pune Railway Station",
+      "order": 210,
+      "lines": [
+        "aqua"
+      ],
+      "aliases": [
+        "Pune Junction",
+        "Railway Station"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Connected to Pune Junction Railway Station. Enter concourse, scan ticket, and board Platform 1 (towards Ramwadi) or Platform 2 (towards Vanaz).",
+      "platforms": {
+        "towards Ramwadi": "Platform 1 (Sample)",
+        "towards Vanaz": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Lifts connecting railway skywalk, street, and platforms.",
+      "exits": [
+        "Exit 1 - Station Road / Bus Stand Side (Sample)",
+        "Exit 2 - Railway Footbridge Link (Sample)"
+      ],
+      "help_point_info": "Sample: Staffed help booth at concourse.",
+      "nearby_landmarks": [
+        "Pune Junction Railway Station"
+      ],
+      "accessibility_notes": "Sample: Step-free skywalk and wide fare gates.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Ruby Hall Clinic",
+      "order": 211,
+      "lines": [
+        "aqua"
+      ],
+      "aliases": [
+        "Ruby Hall",
+        "Sassoon Road"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter from Sassoon Road, clear fare gates, and take Platform 1 (towards Ramwadi) or Platform 2 (towards Vanaz).",
+      "platforms": {
+        "towards Ramwadi": "Platform 1 (Sample)",
+        "towards Vanaz": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Hospital-side lift with wheelchair access.",
+      "exits": [
+        "Exit 1 - Ruby Hall Clinic Side (Sample)",
+        "Exit 2 - Jehangir Hospital Side (Sample)"
+      ],
+      "help_point_info": "Sample: Help desk at concourse.",
+      "nearby_landmarks": [
+        "Ruby Hall Clinic",
+        "Jehangir Hospital"
+      ],
+      "accessibility_notes": "Sample: Priority wheelchair access and tactile strips.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Bund Garden",
+      "order": 212,
+      "lines": [
+        "aqua"
+      ],
+      "aliases": [],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter concourse, scan ticket, and board Platform 1 (towards Ramwadi) or Platform 2 (towards Vanaz).",
+      "platforms": {
+        "towards Ramwadi": "Platform 1 (Sample)",
+        "towards Vanaz": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Lift at main entrance.",
+      "exits": [
+        "Exit 1 - Bund Garden Road Side (Sample)",
+        "Exit 2 - Koregaon Park Approach (Sample)"
+      ],
+      "help_point_info": "Sample: Help point near ticket counter.",
+      "nearby_landmarks": [
+        "Bund Garden",
+        "Koregaon Park"
+      ],
+      "accessibility_notes": "Sample: Step-free lift access.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Yerawada",
+      "order": 213,
+      "lines": [
+        "aqua"
+      ],
+      "aliases": [
+        "Yerwada"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter from Nagar Road, clear gates, and take Platform 1 (towards Ramwadi) or Platform 2 (towards Vanaz).",
+      "platforms": {
+        "towards Ramwadi": "Platform 1 (Sample)",
+        "towards Vanaz": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Lift at concourse.",
+      "exits": [
+        "Exit 1 - Yerawada Gunjan Chowk Side (Sample)",
+        "Exit 2 - Commerzone Approach (Sample)"
+      ],
+      "help_point_info": "Sample: Help desk at concourse.",
+      "nearby_landmarks": [
+        "Gunjan Chowk",
+        "Yerawada"
+      ],
+      "accessibility_notes": "Sample: Tactile paving.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Kalyani Nagar",
+      "order": 214,
+      "lines": [
+        "aqua"
+      ],
+      "aliases": [],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Enter from Nagar Road, scan ticket, and take Platform 1 (towards Ramwadi) or Platform 2 (towards Vanaz).",
+      "platforms": {
+        "towards Ramwadi": "Platform 1 (Sample)",
+        "towards Vanaz": "Platform 2 (Sample)"
+      },
+      "lift_info": "Sample: Lift to concourse and platforms.",
+      "exits": [
+        "Exit 1 - Kalyani Nagar Jogger's Park Side (Sample)",
+        "Exit 2 - Nagar Road Side (Sample)"
+      ],
+      "help_point_info": "Sample: Help point near fare gates.",
+      "nearby_landmarks": [
+        "Kalyani Nagar",
+        "Aga Khan Palace"
+      ],
+      "accessibility_notes": "Sample: Wide wheelchair gate.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    },
+    {
+      "name": "Ramwadi",
+      "order": 215,
+      "lines": [
+        "aqua"
+      ],
+      "aliases": [
+        "Ramwadi Terminal"
+      ],
+      "is_interchange": false,
+      "interchange_notes": "",
+      "entry_and_boarding": "Eastern terminal of Aqua Line. Enter from Nagar Road, clear fare gates, and board Platform 2 (towards Vanaz).",
+      "platforms": {
+        "towards Vanaz": "Platform 1/2 Terminal Departure (Sample) — board train displaying Vanaz"
+      },
+      "lift_info": "Sample: Terminal lifts at both entrances.",
+      "exits": [
+        "Exit 1 - Nagar Road East Side (Sample)",
+        "Exit 2 - Airport Road / Viman Nagar Side (Sample)"
+      ],
+      "help_point_info": "Sample: Terminal Help Desk at concourse.",
+      "nearby_landmarks": [
+        "Ramwadi",
+        "Viman Nagar",
+        "Pune Airport Approach"
+      ],
+      "accessibility_notes": "Sample: Step-free terminal transfer.",
+      "lat": null,
+      "lng": null,
+      "coords_verified": false,
+      "coords_source": "",
+      "exit_data_verified": false
+    }
+  ]
+}
